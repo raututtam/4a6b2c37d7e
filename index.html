@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PSC Study Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">PSC</div>
+        <div>
+          <h1>Study Hub</h1>
+          <p>Syllabus &amp; Notes</p>
+        </div>
+      </div>
+
+      <input id="searchInput" type="search" placeholder="Search topics..." />
+
+      <div class="nav-group">
+        <div class="nav-title">Sections</div>
+        <div id="sectionNav"></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="header">
+        <h2 id="pageTitle">All Sections</h2>
+        <div id="filterPills" class="pills"></div>
+      </header>
+
+      <section id="cardsGrid" class="cards"></section>
+    </main>
+  </div>
+
+  <!-- Modal for Syllabus & Linked Obsidian Note -->
+  <div id="modalBackdrop" class="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <div>
+          <span id="modalTag" class="tag"></span>
+          <h3 id="modalTitle"></h3>
+        </div>
+        <button id="closeModal" aria-label="Close">&times;</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
