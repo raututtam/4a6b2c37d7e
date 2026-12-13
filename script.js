@@ -202,28 +202,23 @@ function renderCards() {
 function openSectionModal(sec) {
   modalTag.textContent = sec.tag;
   modalTitle.textContent = sec.label;
-  modalBody.innerHTML = `
-    <div id="topicList"></div>
-    <div id="noteModePicker" class="note-mode-picker" style="display: none; margin: 12px 0; padding: 12px; border: 1px solid #cbd5e1; border-radius: 8px;"></div>
-    <div id="noteViewer" class="note-box" style="display: none; margin-top: 12px; padding: 14px; border: 1px solid #e2e8f0; border-radius: 8px;"></div>
-  `;
+  modalBody.innerHTML = `<div id="topicList"></div>`;
 
   const topicList = document.getElementById("topicList");
-  const modePicker = document.getElementById("noteModePicker");
-  const noteViewer = document.getElementById("noteViewer");
+  let activePanel = null;
 
-  async function loadMarkdownFile(path) {
-    noteViewer.style.display = "block";
-    noteViewer.innerHTML = `<p>Loading <code>${escapeHtml(path)}</code>...</p>`;
+  async function loadMarkdownInto(container, path) {
+    container.style.display = "block";
+    container.innerHTML = `<p>Loading <code>${escapeHtml(path)}</code>...</p>`;
     try {
       const res = await fetch(path, { cache: "no-store" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const md = await res.text();
-      noteViewer.innerHTML = typeof marked !== "undefined"
+      container.innerHTML = typeof marked !== "undefined"
         ? marked.parse(md)
         : `<pre>${escapeHtml(md)}</pre>`;
     } catch (err) {
-      noteViewer.innerHTML = `<p>Could not load <code>${escapeHtml(path)}</code> (${escapeHtml(err.message)}).</p>`;
+      container.innerHTML = `<p>Could not load <code>${escapeHtml(path)}</code> (${escapeHtml(err.message)}).</p>`;
     }
   }
 
@@ -241,53 +236,82 @@ function openSectionModal(sec) {
     else if (hasExam) badge = "  [Exam Ready]";
     btn.textContent = `${t.title}${badge}`;
 
+    const panel = document.createElement("div");
+    panel.className = "inline-note-panel";
+    panel.style.cssText =
+      "display: none; margin: 6px 0 12px 0; padding: 12px; border: 1px solid #cbd5e1; border-radius: 8px; background: #f8fafc;";
+
+    const pickerBox = document.createElement("div");
+    pickerBox.style.cssText = "display: flex; gap: 8px; flex-wrap: wrap; align-items: center;";
+
+    const viewerBox = document.createElement("div");
+    viewerBox.className = "note-box";
+    viewerBox.style.cssText =
+      "display: none; margin-top: 10px; padding-top: 10px; border-top: 1px solid #e2e8f0;";
+
+    panel.appendChild(pickerBox);
+    panel.appendChild(viewerBox);
+
     btn.onclick = (e) => {
       e.stopPropagation();
-      noteViewer.style.display = "none";
-      noteViewer.innerHTML = "";
+
+      // Toggle off if clicking the already-open topic
+      if (activePanel === panel && panel.style.display === "block") {
+        panel.style.display = "none";
+        activePanel = null;
+        return;
+      }
+
+      // Close any other open topic panel
+      if (activePanel && activePanel !== panel) {
+        activePanel.style.display = "none";
+      }
+      activePanel = panel;
+
+      panel.style.display = "block";
+      viewerBox.style.display = "none";
+      viewerBox.innerHTML = "";
+      pickerBox.innerHTML = "";
 
       if (!hasNormal && !hasExam) {
-        modePicker.style.display = "none";
-        noteViewer.style.display = "block";
-        noteViewer.innerHTML = `<p>No note linked yet for this topic.</p>`;
+        pickerBox.innerHTML = `<p style="margin: 0;">No note linked yet for this topic.</p>`;
         return;
       }
 
       if (hasNormal && !hasExam) {
-        modePicker.style.display = "none";
-        loadMarkdownFile(t.note);
+        loadMarkdownInto(viewerBox, t.note);
         return;
       }
 
       if (!hasNormal && hasExam) {
-        modePicker.style.display = "none";
-        loadMarkdownFile(t.examNote);
+        loadMarkdownInto(viewerBox, t.examNote);
         return;
       }
 
-      modePicker.style.display = "block";
-      modePicker.innerHTML = `
-        <p style="margin: 0 0 8px;">Choose note type for <strong>${escapeHtml(t.title)}</strong>:</p>
-        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-          <button type="button" id="btnNormalNote" class="mode-btn">Normal Note</button>
-          <button type="button" id="btnExamNote" class="mode-btn">Exam Oriented Answer</button>
-        </div>
-      `;
-
-      document.getElementById("btnNormalNote").onclick = (ev) => {
+      const normalBtn = document.createElement("button");
+      normalBtn.type = "button";
+      normalBtn.className = "mode-btn";
+      normalBtn.textContent = "Normal Note";
+      normalBtn.onclick = (ev) => {
         ev.stopPropagation();
-        modePicker.style.display = "none";
-        loadMarkdownFile(t.note);
+        loadMarkdownInto(viewerBox, t.note);
       };
 
-      document.getElementById("btnExamNote").onclick = (ev) => {
+      const examBtn = document.createElement("button");
+      examBtn.type = "button";
+      examBtn.className = "mode-btn";
+      examBtn.textContent = "Exam Oriented Answer";
+      examBtn.onclick = (ev) => {
         ev.stopPropagation();
-        modePicker.style.display = "none";
-        loadMarkdownFile(t.examNote);
+        loadMarkdownInto(viewerBox, t.examNote);
       };
+
+      pickerBox.appendChild(normalBtn);
+      pickerBox.appendChild(examBtn);
     };
 
     topicList.appendChild(btn);
+    topicList.appendChild(panel);
   });
 
   modalBackdrop.hidden = false;
