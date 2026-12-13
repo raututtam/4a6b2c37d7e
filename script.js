@@ -210,20 +210,16 @@ function openSectionModal(sec) {
   const modePicker = document.getElementById("noteModePicker");
   const noteViewer = document.getElementById("noteViewer");
 
-  async function loadMarkdownFile(path, emptyMessage) {
+  async function loadMarkdownFile(path) {
     noteViewer.hidden = false;
-    if (!path) {
-      noteViewer.innerHTML = `<p>${escapeHtml(emptyMessage)}</p>`;
-      return;
-    }
     noteViewer.innerHTML = `<p>Loading note...</p>`;
     try {
       const res = await fetch(path, { cache: "no-store" });
-      if (!res.ok) throw new Error("Not found");
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const md = await res.text();
       noteViewer.innerHTML = marked.parse(md);
-    } catch {
-      noteViewer.innerHTML = `<p>Could not load <code>${escapeHtml(path)}</code>. Check that the file exists and is pushed to GitHub Pages.</p>`;
+    } catch (err) {
+      noteViewer.innerHTML = `<p>Could not load <code>${escapeHtml(path)}</code> (${escapeHtml(err.message)}). Check that the file exists on GitHub Pages.</p>`;
     }
   }
 
@@ -241,7 +237,7 @@ function openSectionModal(sec) {
     } else if (hasNormal) {
       badge = "  [Note Ready]";
     } else if (hasExam) {
-      badge = "  [Exam Note Ready]";
+      badge = "  [Exam Ready]";
     }
     btn.textContent = `${t.title}${badge}`;
 
@@ -252,13 +248,26 @@ function openSectionModal(sec) {
       if (!hasNormal && !hasExam) {
         modePicker.hidden = true;
         noteViewer.hidden = false;
-        noteViewer.innerHTML = `<p>No note or exam answer linked yet for this topic.</p>`;
+        noteViewer.innerHTML = `<p>No note linked yet for this topic.</p>`;
         return;
       }
 
+      if (hasNormal && !hasExam) {
+        modePicker.hidden = true;
+        loadMarkdownFile(t.note);
+        return;
+      }
+
+      if (!hasNormal && hasExam) {
+        modePicker.hidden = true;
+        loadMarkdownFile(t.examNote);
+        return;
+      }
+
+      // Both Normal Note and Exam Oriented Answer exist -> ask which one to open
       modePicker.hidden = false;
       modePicker.innerHTML = `
-        <p class="mode-prompt">Choose what to open for <strong>${escapeHtml(t.title)}</strong>:</p>
+        <p class="mode-prompt">Select note version for <strong>${escapeHtml(t.title)}</strong>:</p>
         <div class="mode-buttons">
           <button type="button" id="btnNormalNote" class="mode-btn">Normal Note</button>
           <button type="button" id="btnExamNote" class="mode-btn">Exam Oriented Answer</button>
@@ -266,11 +275,13 @@ function openSectionModal(sec) {
       `;
 
       document.getElementById("btnNormalNote").onclick = () => {
-        loadMarkdownFile(t.note, "Normal note has not been added for this topic yet.");
+        modePicker.hidden = true;
+        loadMarkdownFile(t.note);
       };
 
       document.getElementById("btnExamNote").onclick = () => {
-        loadMarkdownFile(t.examNote, "Exam-oriented answer has not been added for this topic yet.");
+        modePicker.hidden = true;
+        loadMarkdownFile(t.examNote);
       };
     };
 
