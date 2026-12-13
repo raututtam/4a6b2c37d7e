@@ -204,8 +204,8 @@ function openSectionModal(sec) {
   modalTitle.textContent = sec.label;
   modalBody.innerHTML = `
     <div id="topicList"></div>
-    <div id="noteModePicker" class="note-mode-picker" hidden></div>
-    <div id="noteViewer" class="note-box" hidden></div>
+    <div id="noteModePicker" class="note-mode-picker" style="display: none; margin: 12px 0; padding: 12px; border: 1px solid #cbd5e1; border-radius: 8px;"></div>
+    <div id="noteViewer" class="note-box" style="display: none; margin-top: 12px; padding: 14px; border: 1px solid #e2e8f0; border-radius: 8px;"></div>
   `;
 
   const topicList = document.getElementById("topicList");
@@ -213,15 +213,17 @@ function openSectionModal(sec) {
   const noteViewer = document.getElementById("noteViewer");
 
   async function loadMarkdownFile(path) {
-    noteViewer.hidden = false;
-    noteViewer.innerHTML = `<p>Loading note...</p>`;
+    noteViewer.style.display = "block";
+    noteViewer.innerHTML = `<p>Loading <code>${escapeHtml(path)}</code>...</p>`;
     try {
       const res = await fetch(path, { cache: "no-store" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const md = await res.text();
-      noteViewer.innerHTML = marked.parse(md);
+      noteViewer.innerHTML = typeof marked !== "undefined"
+        ? marked.parse(md)
+        : `<pre>${escapeHtml(md)}</pre>`;
     } catch (err) {
-      noteViewer.innerHTML = `<p>Could not load <code>${escapeHtml(path)}</code> (${escapeHtml(err.message)}). Check that the file exists on GitHub Pages.</p>`;
+      noteViewer.innerHTML = `<p>Could not load <code>${escapeHtml(path)}</code> (${escapeHtml(err.message)}).</p>`;
     }
   }
 
@@ -234,55 +236,53 @@ function openSectionModal(sec) {
     btn.className = "topic-btn";
 
     let badge = "";
-    if (hasNormal && hasExam) {
-      badge = "  [Normal + Exam Ready]";
-    } else if (hasNormal) {
-      badge = "  [Note Ready]";
-    } else if (hasExam) {
-      badge = "  [Exam Ready]";
-    }
+    if (hasNormal && hasExam) badge = "  [Normal + Exam Ready]";
+    else if (hasNormal) badge = "  [Note Ready]";
+    else if (hasExam) badge = "  [Exam Ready]";
     btn.textContent = `${t.title}${badge}`;
 
-    btn.onclick = () => {
-      noteViewer.hidden = true;
+    btn.onclick = (e) => {
+      e.stopPropagation();
+      noteViewer.style.display = "none";
       noteViewer.innerHTML = "";
 
       if (!hasNormal && !hasExam) {
-        modePicker.hidden = true;
-        noteViewer.hidden = false;
+        modePicker.style.display = "none";
+        noteViewer.style.display = "block";
         noteViewer.innerHTML = `<p>No note linked yet for this topic.</p>`;
         return;
       }
 
       if (hasNormal && !hasExam) {
-        modePicker.hidden = true;
+        modePicker.style.display = "none";
         loadMarkdownFile(t.note);
         return;
       }
 
       if (!hasNormal && hasExam) {
-        modePicker.hidden = true;
+        modePicker.style.display = "none";
         loadMarkdownFile(t.examNote);
         return;
       }
 
-      // Both Normal Note and Exam Oriented Answer exist -> ask which one to open
-      modePicker.hidden = false;
+      modePicker.style.display = "block";
       modePicker.innerHTML = `
-        <p class="mode-prompt">Select note version for <strong>${escapeHtml(t.title)}</strong>:</p>
-        <div class="mode-buttons">
+        <p style="margin: 0 0 8px;">Choose note type for <strong>${escapeHtml(t.title)}</strong>:</p>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
           <button type="button" id="btnNormalNote" class="mode-btn">Normal Note</button>
           <button type="button" id="btnExamNote" class="mode-btn">Exam Oriented Answer</button>
         </div>
       `;
 
-      document.getElementById("btnNormalNote").onclick = () => {
-        modePicker.hidden = true;
+      document.getElementById("btnNormalNote").onclick = (ev) => {
+        ev.stopPropagation();
+        modePicker.style.display = "none";
         loadMarkdownFile(t.note);
       };
 
-      document.getElementById("btnExamNote").onclick = () => {
-        modePicker.hidden = true;
+      document.getElementById("btnExamNote").onclick = (ev) => {
+        ev.stopPropagation();
+        modePicker.style.display = "none";
         loadMarkdownFile(t.examNote);
       };
     };
@@ -291,6 +291,7 @@ function openSectionModal(sec) {
   });
 
   modalBackdrop.hidden = false;
+  modalBackdrop.style.display = "flex";
 }
 
 function escapeHtml(str) {
