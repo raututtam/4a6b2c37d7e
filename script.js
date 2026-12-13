@@ -58,7 +58,8 @@ function normalizeSyllabus(data) {
         sec.topics.forEach((t) => {
           mainTopics.push({
             title: t.title,
-            note: t.note || null
+            note: t.note || null,
+            examNote: t.examNote || null
           });
         });
       }
@@ -87,7 +88,8 @@ function normalizeSyllabus(data) {
             sec.topics.forEach((t) => {
               topics.push({
                 title: `${secPrefix}${t.title}`,
-                note: t.note || null
+                note: t.note || null,
+                examNote: t.examNote || null
               });
             });
           }
