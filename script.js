@@ -1,4 +1,4 @@
-const sections = [
+const fallbackSections = [
   {
     id: "first",
     label: "First",
@@ -15,75 +15,12 @@ const sections = [
     color: "#7c3aed",
     topics: [
       { title: "1.1 Fundamentals of governance — शासनका आधारभूत पक्षहरू", note: "notes/second/1.1-fundamentals-of-governance.md" },
-      { title: "1.2 Political and administrative structures of governance — शासनको राजनीतिक तथा प्रशासनिक संरचना", note: null },
-      { title: "1.3 Right to information and transparency — सूचनाको हक र पारदर्शिता", note: null },
-      { title: "1.4 Nation building and state building — राष्ट्र निर्माण र राज्य निर्माण", note: null },
-      { title: "1.5 Governance systems in Nepal — नेपालको शासन प्रणाली", note: null },
-      { title: "1.6 National security management — राष्ट्रिय सुरक्षा व्यवस्थापन", note: null },
-      { title: "1.7 Multi-level governance and Nepal — बहुस्तरीय शासन र नेपाल", note: null },
-      { title: "2.1 Constitutionalism — संविधानवाद", note: null },
-      { title: "2.2 Constitutional development in Nepal — नेपालको संवैधानिक विकासक्रम", note: null },
-      { title: "2.3.1 Present constitution: Salient features, executive, legislative & judiciary", note: null },
-      { title: "2.3.2 Present constitution: Fundamental rights, DPSP & policies", note: null },
-      { title: "2.3.3 Constitutional and statutory bodies — संवैधानिक र कानूनी निकाय", note: null },
-      { title: "2.4 Human rights — मानव अधिकार", note: null },
-      { title: "2.5 Civic sense, duties and responsibilities — नागरिक चेतना, कर्तव्य र जिम्मेवारी", note: null },
-      { title: "2.6 Sources of law and law making process in Nepal — कानूनका स्रोत र निर्माण प्रक्रिया", note: null },
-      { title: "2.7 Rule of law, inclusion and affirmative action — कानूनी राज्य, समावेशीकरण र सकारात्मक विभेद", note: null },
-      { title: "3.1 Concept, functions, characteristics and role of public service", note: null },
-      { title: "3.2 Public service delivery — सार्वजनिक सेवा प्रवाह", note: null },
-      { title: "3.3 Political neutrality, commitment, transparency and accountability", note: null },
-      { title: "3.4 Utilization of public funds, ethics and morality — सार्वजनिक कोष, सदाचार र नैतिकता", note: null },
-      { title: "3.5 Public management, civil service and bureaucracy", note: null },
-      { title: "3.6 Public policy: formulation process and analysis — सार्वजनिक नीति तर्जुमा र विश्लेषण", note: null },
-      { title: "3.7 Public Service Charter — सार्वजनिक सेवा बडापत्र", note: null },
-      { title: "3.8 E-governance — विद्युतीय शासन", note: null },
-      { title: "4.1 Human Resource Management — मानव स्रोत व्यवस्थापन", note: null },
-      { title: "4.2 Public financial management: planning and budgeting in Nepal", note: null },
-      { title: "4.3 Government accounting and auditing system in Nepal", note: null },
-      { title: "4.4 Financial management and social accountability", note: null },
-      { title: "4.5 Development planning and current periodic plan — विकास योजना र आवधिक योजना", note: null },
-      { title: "4.6 Participatory planning and development — सहभागितामूलक योजना र विकास", note: null }
-    ]
-  },
-  {
-    id: "third",
-    label: "Third",
-    tag: "Paper · Third",
-    color: "#ea580c",
-    topics: [
-      { title: "Add Third syllabus item 1", note: null }
-    ]
-  },
-  {
-    id: "fourth",
-    label: "Fourth",
-    tag: "Paper · Fourth",
-    color: "#db2777",
-    topics: [
-      { title: "Add Fourth syllabus item 1", note: null }
-    ]
-  },
-  {
-    id: "mofa-fifth",
-    label: "MoFA(Fifth)",
-    tag: "MoFA · Fifth",
-    color: "#0d9488",
-    topics: [
-      { title: "Add MoFA(Fifth) syllabus item 1", note: null }
-    ]
-  },
-  {
-    id: "mofa-sixth",
-    label: "MoFA(Sixth)",
-    tag: "MoFA · Sixth",
-    color: "#16a34a",
-    topics: [
-      { title: "Add MoFA(Sixth) syllabus item 1", note: null }
+      { title: "1.2 Political and administrative structures of governance — शासनको राजनीतिक तथा प्रशासनिक संरचना", note: "notes/second/1.2-political-administrative-structures.md" }
     ]
   }
 ];
 
+let sections = [...fallbackSections];
 let activeSection = "all";
 let query = "";
 
@@ -98,6 +35,91 @@ const modalTag = document.getElementById("modalTag");
 const modalTitle = document.getElementById("modalTitle");
 const modalBody = document.getElementById("modalBody");
 const closeModal = document.getElementById("closeModal");
+
+const palette = ["#2563eb", "#7c3aed", "#ea580c", "#db2777", "#0d9488", "#16a34a", "#4f46e5", "#d97706"];
+
+function slugId(text, index) {
+  const base = String(text || `sec-${index}`)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+  return base || `sec-${index}`;
+}
+
+function normalizeSyllabus(data) {
+  const normalized = [];
+  let colorIdx = 0;
+
+  // Main paper object (e.g., id: "second", sections: [...])
+  if (data && Array.isArray(data.sections)) {
+    const mainTopics = [];
+    data.sections.forEach((sec) => {
+      if (Array.isArray(sec.topics)) {
+        sec.topics.forEach((t) => {
+          mainTopics.push({
+            title: t.title,
+            note: t.note || null
+          });
+        });
+      }
+    });
+
+    normalized.push({
+      id: data.id || "second",
+      label: data.label || data.title || "Second Paper",
+      tag: data.tag || "Paper II",
+      color: palette[colorIdx++ % palette.length],
+      topics: mainTopics
+    });
+  }
+
+  // Additional papers array (Paper III, Paper IV, MoFA Extra I & II)
+  if (data && Array.isArray(data.additionalPapers)) {
+    data.additionalPapers.forEach((paperObj, pIdx) => {
+      const paperTitle = paperObj.paper || `Extra Paper ${pIdx + 1}`;
+      const shortLabel = paperTitle.split("(")[0].trim();
+      const topics = [];
+
+      if (Array.isArray(paperObj.sections)) {
+        paperObj.sections.forEach((sec) => {
+          const secPrefix = sec.title ? `${sec.title} — ` : "";
+          if (Array.isArray(sec.topics)) {
+            sec.topics.forEach((t) => {
+              topics.push({
+                title: `${secPrefix}${t.title}`,
+                note: t.note || null
+              });
+            });
+          }
+        });
+      }
+
+      normalized.push({
+        id: slugId(shortLabel, pIdx + 2),
+        label: shortLabel,
+        tag: paperTitle,
+        color: palette[colorIdx++ % palette.length],
+        topics
+      });
+    });
+  }
+
+  return normalized.length ? normalized : fallbackSections;
+}
+
+async function loadSyllabus() {
+  try {
+    const res = await fetch("./syllabus.json", { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    sections = normalizeSyllabus(data);
+  } catch (err) {
+    console.warn("Using fallbackSections because syllabus.json could not be loaded:", err);
+    sections = [...fallbackSections];
+  }
+  renderNav();
+  renderCards();
+}
 
 function selectSection(id) {
   activeSection = id;
@@ -134,6 +156,7 @@ function getFiltered() {
     const okSearch =
       !q ||
       sec.label.toLowerCase().includes(q) ||
+      sec.tag.toLowerCase().includes(q) ||
       sec.topics.some((t) => t.title.toLowerCase().includes(q));
     return okSection && okSearch;
   });
@@ -200,7 +223,7 @@ function openSectionModal(sec) {
         const md = await res.text();
         noteViewer.innerHTML = marked.parse(md);
       } catch {
-        noteViewer.innerHTML = `<p>Could not load <code>${escapeHtml(t.note)}</code>. Run via a local server or push to GitLab Pages.</p>`;
+        noteViewer.innerHTML = `<p>Could not load <code>${escapeHtml(t.note)}</code>. Check that the file exists and is pushed to GitHub Pages.</p>`;
       }
     };
     topicList.appendChild(btn);
@@ -227,5 +250,4 @@ modalBackdrop.addEventListener("click", (e) => {
   if (e.target === modalBackdrop) modalBackdrop.hidden = true;
 });
 
-renderNav();
-renderCards();
+loadSyllabus();
