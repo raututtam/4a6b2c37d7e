@@ -1,0 +1,356 @@
+{
+  "id": "second",
+  "label": "Second Paper (शासन प्रणाली)",
+  "tag": "Paper II · 100 Marks",
+  "title": "Paper II: Governance Systems — द्वितीय पत्र: शासन प्रणाली",
+  "subtitle": "Click any topic below to open its Obsidian note.",
+  "sections": [
+    {
+      "sectionTitle": "Section A — खण्ड क",
+      "marks": "10 Marks × 3 Questions = 30 Marks",
+      "unit": "1. State and Governance — १. राज्य र शासन",
+      "topics": [
+        {
+          "title": "1.1 Fundamentals of governance: concept, context and characteristics — शासनका आधारभूत पक्षहरू: अवधारणा, सन्दर्भ र विशेषताहरू",
+          "note": "notes/second/1.1-fundamentals-of-governance.md"
+        },
+        {
+          "title": "1.2 Political and administrative structures of governance — शासनको राजनीतिक तथा प्रशासनिक संरचना",
+          "note": "notes/second/1.2-political-administrative-structures.md"
+        },
+        {
+          "title": "1.3 Right to information and transparency — सूचनाको हक र पारदर्शिता",
+          "note": "notes/second/1.3-rti-and-transparency.md"
+        },
+        {
+          "title": "1.4 Nation building and state building — राष्ट्र निर्माण र राज्य निर्माण",
+          "note": "notes/second/1.4-nation-and-state-building.md"
+        },
+        {
+          "title": "1.5 Governance systems in Nepal — नेपालको शासन प्रणाली",
+          "note": "notes/second/1.5-governance-systems-in-nepal.md"
+        },
+        {
+          "title": "1.6 National security management: concept, scope and existing provisions of national security in Nepal — राष्ट्रिय सुरक्षा व्यवस्थापन: अवधारणा, क्षेत्र र नेपालमा राष्ट्रिय सुरक्षाका विद्यमान प्रावधानहरू",
+          "note": "notes/second/1.6-national-security-management.md"
+        },
+        {
+          "title": "1.7 Multi-level governance and Nepal: informal governance, civil society governance, local governance, cooperative governance, corporate governance and United Nations Organization — बहुस्तरीय शासन र नेपाल: अनौपचारिक शासन, नागरिक समाजको शासन, स्थानीय शासन, सहकारितामूलक शासन, व्यावसायिक (कर्पोरेट) शासन र संयुक्त राष्ट्र सङ्घ",
+          "note": "notes/second/1.7-multi-level-governance-nepal.md"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Section B — खण्ड ख",
+      "marks": "10 Marks × 2 Questions = 20 Marks",
+      "unit": "2. Constitution and Law — २. संविधान र कानून",
+      "topics": [
+        {
+          "title": "2.1 Constitutionalism — संविधानवाद",
+          "note": "notes/second/2.1-constitutionalism.md"
+        },
+        {
+          "title": "2.2 Constitutional development in Nepal — नेपालको संवैधानिक विकासक्रम",
+          "note": "notes/second/2.2-constitutional-development-nepal.md"
+        },
+        {
+          "title": "2.3.1 Present constitution of Nepal: Salient features, executive, legislative and judiciary — नेपालको वर्तमान संविधान: प्रमुख विशेषताहरू, कार्यपालिका, व्यवस्थापिका र न्यायपालिका",
+          "note": "notes/second/2.3.1-salient-features-organs-of-state.md"
+        },
+        {
+          "title": "2.3.2 Present constitution of Nepal: Fundamental rights, directive principles and policies of the State — नेपालको वर्तमान संविधान: मौलिक हक, राज्यका निर्देशक सिद्धान्त र नीतिहरू",
+          "note": "notes/second/2.3.2-fundamental-rights-dpsp-policies.md"
+        },
+        {
+          "title": "2.3.3 Present constitution of Nepal: Function and jurisdiction of constitutional and statutory bodies — नेपालको वर्तमान संविधान: संवैधानिक र कानूनी निकायहरूको कार्य र क्षेत्राधिकार",
+          "note": "notes/second/2.3.3-constitutional-statutory-bodies.md"
+        },
+        {
+          "title": "2.4 Human rights — मानव अधिकार",
+          "note": "notes/second/2.4-human-rights.md"
+        },
+        {
+          "title": "2.5 Civic sense, duties and responsibilities of people — नागरिक चेतना, नागरिकका कर्तव्य र जिम्मेवारीहरू",
+          "note": "notes/second/2.5-civic-sense-duties-responsibilities.md"
+        },
+        {
+          "title": "2.6 Sources of law and law making process in Nepal — कानूनका स्रोतहरू र नेपालमा कानून निर्माण प्रक्रिया",
+          "note": "notes/second/2.6-sources-and-law-making-nepal.md"
+        },
+        {
+          "title": "2.7 Rule of law, democratic values and norms, inclusion, proportional representation and affirmative action — कानूनी राज्य, लोकतान्त्रिक मूल्य र मान्यता, समावेशीकरण, समानुपातिक प्रतिनिधित्व र सकारात्मक विभेद (सकारात्मक कार्य)",
+          "note": "notes/second/2.7-rule-of-law-inclusion-affirmative-action.md"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Section C — खण्ड ग",
+      "marks": "10 Marks × 3 Questions = 30 Marks",
+      "unit": "3. Public Service and Public Management — ३. सार्वजनिक सेवा र सार्वजनिक व्यवस्थापन",
+      "topics": [
+        {
+          "title": "3.1 Concept, functions, characteristics and role of public service — सार्वजनिक सेवाको अवधारणा, कार्यहरू, विशेषताहरू र भूमिका",
+          "note": "notes/second/3.1-concept-functions-role-public-service.md"
+        },
+        {
+          "title": "3.2 Public service delivery — सार्वजनिक सेवा प्रवाह",
+          "note": "notes/second/3.2-public-service-delivery.md"
+        },
+        {
+          "title": "3.3 Political neutrality, commitment, transparency and accountability — राजनीतिक तटस्थता, प्रतिबद्धता, पारदर्शिता र जवाफदेहिता",
+          "note": "notes/second/3.3-neutrality-commitment-transparency-accountability.md"
+        },
+        {
+          "title": "3.4 Utilization of public funds, ethics and morality — सार्वजनिक कोषको उपयोग, सदाचार र नैतिकता",
+          "note": "notes/second/3.4-public-funds-ethics-morality.md"
+        },
+        {
+          "title": "3.5 Public management, civil service and bureaucracy — सार्वजनिक व्यवस्थापन, निजामती सेवा र कर्मचारीतन्त्र",
+          "note": "notes/second/3.5-public-management-civil-service-bureaucracy.md"
+        },
+        {
+          "title": "3.6 Public policy: formulation process and analysis — सार्वजनिक नीति: तर्जुमा प्रक्रिया र विश्लेषण",
+          "note": "notes/second/3.6-public-policy-formulation-analysis.md"
+        },
+        {
+          "title": "3.7 Public Service Charter — सार्वजनिक सेवा बडापत्र (नागरिक बडापत्र)",
+          "note": "notes/second/3.7-public-service-charter.md"
+        },
+        {
+          "title": "3.8 E-governance — विद्युतीय शासन (इ-गभर्नेन्स)",
+          "note": "notes/second/3.8-e-governance.md"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Section D — खण्ड घ",
+      "marks": "10 Marks × 2 Questions = 20 Marks",
+      "unit": "4. Resource Management and Planning — ४. स्रोत व्यवस्थापन र योजना",
+      "topics": [
+        {
+          "title": "4.1 Human Resource Management: procurement, development, utilization and maintenance — मानव स्रोत व्यवस्थापन: प्राप्ति, विकास, उपयोग र सम्भार",
+          "note": "notes/second/4.1-human-resource-management.md"
+        },
+        {
+          "title": "4.2 Public financial management: planning and budgeting system in Nepal — सार्वजनिक वित्तीय व्यवस्थापन: नेपालमा योजना र बजेट प्रणाली",
+          "note": "notes/second/4.2-public-financial-management-budgeting.md"
+        },
+        {
+          "title": "4.3 Government accounting and auditing system in Nepal — नेपालमा सरकारी लेखा र लेखापरीक्षण प्रणाली",
+          "note": "notes/second/4.3-government-accounting-auditing-nepal.md"
+        },
+        {
+          "title": "4.4 Financial management and social accountability — वित्तीय व्यवस्थापन र सामाजिक जवाफदेहिता",
+          "note": "notes/second/4.4-financial-management-social-accountability.md"
+        },
+        {
+          "title": "4.5 Development planning and current periodic plan — विकास योजना र वर्तमान आवधिक योजना",
+          "note": "notes/second/4.5-development-planning-periodic-plan.md"
+        },
+        {
+          "title": "4.6 Participatory planning and development — सहभागितामूलक योजना र विकास",
+          "note": "notes/second/4.6-participatory-planning-development.md"
+        }
+      ]
+    }
+  ],
+  "additionalPapers": [
+    {
+      "paper": "Paper III: Contemporary Issues (तृतीय पत्र: समसामयिक विषयहरू)",
+      "sections": [
+        {
+          "title": "Section A: Social Issues - 10M × 3 = 30M (खण्ड क: सामाजिक विषयहरू)",
+          "topics": [
+            { "id": "3-1-1", "title": "1.1 Social disputes and conflict (सामाजिक विवाद र द्वन्द्व)", "note": "notes/paper-3/1.1-social-disputes-and-conflict.md" },
+            { "id": "3-1-2", "title": "1.2 Social justice and equality (सामाजिक न्याय र समानता)", "note": "notes/paper-3/1.2-social-justice-and-equality.md" },
+            { "id": "3-1-3", "title": "1.3 Social and cultural transformation (सामाजिक र सांस्कृतिक रूपान्तरण)", "note": "notes/paper-3/1.3-social-and-cultural-transformation.md" },
+            { "id": "3-1-4", "title": "1.4 Distributive justice of resources: disparities and marginalization (स्रोतको वितरणात्मक न्याय: असमानता र सीमान्तकरण)", "note": "notes/paper-3/1.4-distributive-justice-of-resources.md" },
+            { "id": "3-1-5", "title": "1.5 Social protection, social security and social responsibility (सामाजिक संरक्षण, सामाजिक सुरक्षा र सामाजिक उत्तरदायित्व)", "note": "notes/paper-3/1.5-social-protection-security-and-responsibility.md" },
+            { "id": "3-1-6", "title": "1.6 Cultural diversity and social mobilization (सांस्कृतिक विविधता र सामाजिक परिचालन)", "note": "notes/paper-3/1.6-cultural-diversity-and-social-mobilization.md" },
+            { "id": "3-1-7", "title": "1.7 Population: settlement, migration, urbanization, aging, refugee, displaced (जनसङ्ख्या: बसोबास, बसाइँसराइ, सहरीकरण आदि)", "note": "notes/paper-3/1.7-population-and-migration.md" },
+            { "id": "3-1-8", "title": "1.8 Organized crime, corruption and money laundering (सङ्गठित अपराध, भ्रष्टाचार र सम्पत्ति शुद्धीकरण)", "note": "notes/paper-3/1.8-organized-crime-and-corruption.md" },
+            { "id": "3-1-9", "title": "1.9 Food sovereignty and security (खाद्य सम्प्रभुता र सुरक्षा)", "note": "notes/paper-3/1.9-food-sovereignty-and-security.md" }
+          ]
+        },
+        {
+          "title": "Section B: Economic Issues - 10M × 2 = 20M (खण्ड ख: आर्थिक विषयहरू)",
+          "topics": [
+            { "id": "3-2-1", "title": "2.1 Economic growth and economic development (आर्थिक वृद्धि र आर्थिक विकास)", "note": "notes/paper-3/2.1-economic-growth-and-development.md" },
+            { "id": "3-2-2", "title": "2.2 Major aspects of economic development (आर्थिक विकासका प्रमुख पक्षहरू)", "note": "notes/paper-3/2.2-major-aspects-of-economic-development.md" },
+            { "id": "3-2-3", "title": "2.3 Role of public, private and cooperative sectors (सार्वजनिक, निजी र सहकारी क्षेत्रको भूमिका)", "note": "notes/paper-3/2.3-role-of-public-private-cooperative-sectors.md" },
+            { "id": "3-2-4", "title": "2.4 Foreign assistance and international co-operation (वैदेशिक सहायता र अन्तर्राष्ट्रिय सहयोग)", "note": "notes/paper-3/2.4-foreign-assistance-and-cooperation.md" },
+            { "id": "3-2-5", "title": "2.5 Foreign Investment: portfolio and direct (वैदेशिक लगानी: पोर्टफोलियो र प्रत्यक्ष FDI)", "note": "notes/paper-3/2.5-foreign-investment-fdi.md" },
+            { "id": "3-2-6", "title": "2.6 Technology transfer and intellectual property rights (बौद्धिक सम्पत्ति अधिकार सहित प्रविधि हस्तान्तरण)", "note": "notes/paper-3/2.6-technology-transfer-and-ipr.md" },
+            { "id": "3-2-7", "title": "2.7 Trade, market and labour liberalization (व्यापार, बजार र श्रम उदारीकरण)", "note": "notes/paper-3/2.7-trade-market-and-labour-liberalization.md" },
+            { "id": "3-2-8", "title": "2.8 Economic diplomacy (आर्थिक कूटनीति)", "note": "notes/paper-3/2.8-economic-diplomacy.md" },
+            { "id": "3-2-9", "title": "2.9 Poverty and unemployment (गरिबी र बेरोजगारी)", "note": "notes/paper-3/2.9-poverty-and-unemployment.md" }
+          ]
+        },
+        {
+          "title": "Section C: Developmental Issues - 10M × 3 = 30M (खण्ड ग: विकासात्मक विषयहरू)",
+          "topics": [
+            { "id": "3-3-1", "title": "3.1 Human development (मानव विकास)", "note": "notes/paper-3/3.1-human-development.md" },
+            { "id": "3-3-2", "title": "3.2 Infrastructure development (पूर्वाधार विकास)", "note": "notes/paper-3/3.2-infrastructure-development.md" },
+            { "id": "3-3-3", "title": "3.3 Sustainable development and natural resources (दिगो विकास र प्राकृतिक स्रोतहरू)", "note": "notes/paper-3/3.3-sustainable-development-and-resources.md" },
+            { "id": "3-3-4", "title": "3.4 Role of state and non-state actors in development (विकास प्रक्रियामा राजकीय र गैर-राजकीय पात्रहरू)", "note": "notes/paper-3/3.4-state-and-non-state-actors.md" },
+            { "id": "3-3-5", "title": "3.5 Peace and conflict sensitive development (शान्ति र द्वन्द्व संवेदनशील विकास)", "note": "notes/paper-3/3.5-peace-and-conflict-sensitive-development.md" },
+            { "id": "3-3-6", "title": "3.6 Decentralization and local self-governance (विकेन्द्रीकरण र स्थानीय स्वायत्त शासन)", "note": "notes/paper-3/3.6-decentralization-and-local-governance.md" },
+            { "id": "3-3-7", "title": "3.7 Citizen engagement in development (विकासमा नागरिक संलग्नता)", "note": "notes/paper-3/3.7-citizen-engagement-in-development.md" },
+            { "id": "3-3-8", "title": "3.8 Partnership and community-based development (साझेदारी र समुदायमा आधारित विकास)", "note": "notes/paper-3/3.8-partnership-and-community-development.md" },
+            { "id": "3-3-9", "title": "3.9 Role of ICT in development (विकासमा सूचना तथा सञ्चार प्रविधिको भूमिका)", "note": "notes/paper-3/3.9-role-of-ict-in-development.md" },
+            { "id": "3-3-10", "title": "3.10 Globalization and development (भूमण्डलीकरण र विकास)", "note": "notes/paper-3/3.10-globalization-and-development.md" }
+          ]
+        },
+        {
+          "title": "Section D: Environmental Issues - 10M × 2 = 20M (खण्ड घ: वातावरणीय विषयहरू)",
+          "topics": [
+            { "id": "3-4-1", "title": "4.1 Ecosystem (पारिस्थितिक प्रणाली / इकोसिस्टम)", "note": "notes/paper-3/4.1-ecosystem.md" },
+            { "id": "3-4-2", "title": "4.2 Bio-diversity and conservation (जैविक विविधता र संरक्षण)", "note": "notes/paper-3/4.2-bio-diversity-and-conservation.md" },
+            { "id": "3-4-3", "title": "4.3 Climate change and carbon trade (जलवायु परिवर्तन र कार्बन व्यापार)", "note": "notes/paper-3/4.3-climate-change-and-carbon-trade.md" },
+            { "id": "3-4-4", "title": "4.4 Environment degradation (वातावरणीय ह्रास)", "note": "notes/paper-3/4.4-environment-degradation.md" },
+            { "id": "3-4-5", "title": "4.5 Deforestation (वनविनाश)", "note": "notes/paper-3/4.5-deforestation.md" },
+            { "id": "3-4-6", "title": "4.6 Crisis/Disaster management (सङ्कट/विपद् व्यवस्थापन)", "note": "notes/paper-3/4.6-crisis-disaster-management.md" },
+            { "id": "3-4-7", "title": "4.7 Environment and development (वातावरण र विकास)", "note": "notes/paper-3/4.7-environment-and-development.md" },
+            { "id": "3-4-8", "title": "4.8 Energy crisis and energy conservation (ऊर्जा सङ्कट र ऊर्जा संरक्षण)", "note": "notes/paper-3/4.8-energy-crisis-and-conservation.md" },
+            { "id": "3-4-9", "title": "4.9 Pollution and waste management (प्रदूषण र फोहोरमैला व्यवस्थापन)", "note": "notes/paper-3/4.9-pollution-and-waste-management.md" }
+          ]
+        }
+      ]
+    },
+    {
+      "paper": "Paper IV: Service Related Subject (चतुर्थ पत्र: सेवा सम्बन्धी विषय)",
+      "sections": [
+        {
+          "title": "Section A: Public Management - 30M (खण्ड क: सार्वजनिक व्यवस्थापन)",
+          "topics": [
+            { "id": "4-1-1", "title": "1.1 Introduction and scope of public management (सार्वजनिक व्यवस्थापनको परिचय र क्षेत्र)", "note": "notes/paper-4/1.1-introduction-and-scope-of-public-management.md" },
+            { "id": "4-1-2", "title": "1.2 Personnel management aspects (कर्मचारी प्रशासन व्यवस्थापनका विभिन्न पक्षहरू)", "note": "notes/paper-4/1.2-personnel-management.md" },
+            { "id": "4-1-3", "title": "1.3 Organization: concept, nature, type and OD (सङ्गठन र सङ्गठनात्मक विकास)", "note": "notes/paper-4/1.3-organization-and-od.md" },
+            { "id": "4-1-4", "title": "1.4 Core management functions, authority, supervision and M&E (निर्देशन, नियन्त्रण, पदसोपान, निर्णय, नेतृत्व, अनुगमन तथा मूल्याङ्कन)", "note": "notes/paper-4/1.4-management-functions-and-me.md" },
+            { "id": "4-1-5", "title": "1.5 Evolution, structure, reforms and challenges of Nepal's public administration (नेपालको सार्वजनिक प्रशासनको विकासक्रम, संरचना, सुधार र चुनौती)", "note": "notes/paper-4/1.5-nepal-public-administration-evolution-and-reforms.md" },
+            { "id": "4-1-6", "title": "1.6 Management audit (व्यवस्थापन परीक्षण)", "note": "notes/paper-4/1.6-management-audit.md" },
+            { "id": "4-1-7", "title": "1.7 Professionalism, discipline and code of conduct (व्यावसायिकता, अनुशासन र आचारसंहिता)", "note": "notes/paper-4/1.7-professionalism-discipline-and-code-of-conduct.md" },
+            { "id": "4-1-8", "title": "1.8 Citizen involvement in performance evaluation (कार्यसम्पादन मूल्याङ्कनमा नागरिक संलग्नता)", "note": "notes/paper-4/1.8-citizen-involvement-in-evaluation.md" },
+            { "id": "4-1-9", "title": "1.9 Innovative trends of public management (सार्वजनिक व्यवस्थापनका नवीन प्रवृत्तिहरू)", "note": "notes/paper-4/1.9-innovative-trends-in-public-management.md" },
+            { "id": "4-1-10", "title": "1.10 ICT in public service delivery: opportunities and challenges (सार्वजनिक सेवा प्रवाहमा ICT को प्रयोग)", "note": "notes/paper-4/1.10-ict-in-public-service-delivery.md" }
+          ]
+        },
+        {
+          "title": "Section B: Revenue Administration - 20M (खण्ड ख: राजस्व प्रशासन)",
+          "topics": [
+            { "id": "4-2-1", "title": "2.1 Financial procedures (आर्थिक कार्यविधिहरू)", "note": "notes/paper-4/2.1-financial-procedures.md" },
+            { "id": "4-2-2", "title": "2.2 Concept and principles of revenue (राजस्वको अवधारणा र सिद्धान्तहरू)", "note": "notes/paper-4/2.2-concept-and-principles-of-revenue.md" },
+            { "id": "4-2-3", "title": "2.3 Public income, public expenditure and public debt (सार्वजनिक आय, खर्च र ऋण)", "note": "notes/paper-4/2.3-public-income-expenditure-and-debt.md" },
+            { "id": "4-2-4", "title": "2.4 Tax system in Nepal: structure and implementability (नेपालको कर प्रणाली: संरचना र कार्यान्वयन योग्यता)", "note": "notes/paper-4/2.4-tax-system-in-nepal.md" },
+            { "id": "4-2-5", "title": "2.5 Intergovernmental financial transfer and revenue allocation (अन्तरसरकारी वित्तीय हस्तान्तरण र राजस्व बाँडफाँड)", "note": "notes/paper-4/2.5-intergovernmental-financial-transfer.md" },
+            { "id": "4-2-6", "title": "2.6 Economic, financial and monetary policy (आर्थिक, वित्तीय र मौद्रिक नीति)", "note": "notes/paper-4/2.6-economic-financial-and-monetary-policy.md" },
+            { "id": "4-2-7", "title": "2.7 Budget cycle: formulation, implementation and evaluation (बजेट चक्र: तर्जुमा, कार्यान्वयन र मूल्याङ्कन)", "note": "notes/paper-4/2.7-budget-cycle.md" }
+          ]
+        },
+        {
+          "title": "Section C (Part 1): Government Accounting & Reporting - 20M (खण्ड ग: सरकारी वित्तीय कारोबारको लेखाङ्कन र प्रतिवेदन)",
+          "topics": [
+            { "id": "4-3-1", "title": "3.1 Government financial transactions and reporting system (सरकारी वित्तीय कारोबार र प्रतिवेदन प्रणाली)", "note": "notes/paper-4/3.1-government-financial-transactions.md" },
+            { "id": "4-3-2", "title": "3.2 Double entry, cash and accrual accounting (दोहोरो, नगद र प्रोदभावी लेखा प्रणाली)", "note": "notes/paper-4/3.2-accounting-systems.md" },
+            { "id": "4-3-3", "title": "3.3 Chart of Accounts, TSA and RMIS (Chart of Accounts, TSA र RMIS)", "note": "notes/paper-4/3.3-coa-tsa-and-rmis.md" },
+            { "id": "4-3-4", "title": "3.4 Public assets, store/inventory and deposit accounting (सार्वजनिक सम्पत्ति, जिन्सी र धरौटी स्रेस्ता)", "note": "notes/paper-4/3.4-assets-store-and-deposit-accounting.md" },
+            { "id": "4-3-5", "title": "3.5 NEPSAS and financial procedure legal provisions (NEPSAS र आर्थिक कार्यविधि कानूनी व्यवस्था)", "note": "notes/paper-4/3.5-nepsas-and-financial-laws.md" },
+            { "id": "4-3-6", "title": "3.6 Public procurement management and laws (सार्वजनिक खरिद व्यवस्थापन र कानूनी व्यवस्था)", "note": "notes/paper-4/3.6-public-procurement-management.md" }
+          ]
+        },
+        {
+          "title": "Section C (Part 2): Auditing System - 10M (खण्ड ग: लेखापरीक्षण प्रणाली)",
+          "topics": [
+            { "id": "4-4-1", "title": "4.1 Auditing: introduction, purpose, types, principles and importance (लेखापरीक्षणको परिचय, प्रकार, सिद्धान्त र महत्त्व)", "note": "notes/paper-4/4.1-auditing-basics-and-importance.md" },
+            { "id": "4-4-2", "title": "4.2 Government and corporate auditing standards (सरकारी र कर्पोरेट लेखापरीक्षण मान)", "note": "notes/paper-4/4.2-auditing-standards.md" },
+            { "id": "4-4-3", "title": "4.3 Irregularities and settlement of irregularities (बेरुजु र बेरुजु फछ्र्यौट)", "note": "notes/paper-4/4.3-irregularities-and-settlement.md" },
+            { "id": "4-4-4", "title": "4.4 Audit of federal, provincial, local levels and SOEs (सङ्घ, प्रदेश, स्थानीय तह र सरकारी स्वामित्वका संस्थाको लेखापरीक्षण)", "note": "notes/paper-4/4.4-audit-across-levels-and-soes.md" },
+            { "id": "4-4-5", "title": "4.5 Legal provisions on Auditor General and auditing (महालेखापरीक्षक र लेखापरीक्षण कानूनी व्यवस्था)", "note": "notes/paper-4/4.5-auditor-general-and-legal-provisions.md" },
+            { "id": "4-4-6", "title": "4.6 National and international auditing institutions: ICAN, INTOSAI, ASOSAI (ICAN, INTOSAI, ASOSAI)", "note": "notes/paper-4/4.6-auditing-institutions.md" }
+          ]
+        },
+        {
+          "title": "Section D: Parliamentary Process and Federal System - 20M (खण्ड घ: संसदीय प्रक्रिया र सङ्घीय प्रणाली)",
+          "topics": [
+            { "id": "4-5-1", "title": "5.1 Federal system and federalism in Nepal (सङ्घीय प्रणाली र नेपालमा सङ्घीयता)", "note": "notes/paper-4/5.1-federal-system-in-nepal.md" },
+            { "id": "4-5-2", "title": "5.2 Legislative interrelation among federal, provincial and local levels (व्यवस्थापकीय अन्तरसम्बन्ध)", "note": "notes/paper-4/5.2-legislative-interrelation.md" },
+            { "id": "4-5-3", "title": "5.3 Management procedures and law making process (कार्यसञ्चालन कार्यविधि र कानून निर्माण प्रक्रिया)", "note": "notes/paper-4/5.3-law-making-process.md" },
+            { "id": "4-5-4", "title": "5.4 Interrelation between House of Representatives and National Assembly (प्रतिनिधि सभा र राष्ट्रिय सभा बीचको अन्तरसम्बन्ध)", "note": "notes/paper-4/5.4-hor-and-national-assembly-interrelation.md" },
+            { "id": "4-5-5", "title": "5.5 Interrelation among Parliament, Committees and Constitutional Bodies (संसद, संसदीय समिति र संवैधानिक निकाय)", "note": "notes/paper-4/5.5-parliament-committees-constitutional-bodies.md" },
+            { "id": "4-5-6", "title": "5.6 Role of Parliamentary Officials, Parties and Opposition (संसदीय पदाधिकारी, दल र प्रतिपक्षको भूमिका)", "note": "notes/paper-4/5.6-parliamentary-officials-parties-opposition.md" },
+            { "id": "4-5-7", "title": "5.7 Role of Secretariat of Conduction and Management Committee (सञ्चालन तथा व्यवस्थापन समिति सचिवालय)", "note": "notes/paper-4/5.7-conduction-management-committee-secretariat.md" },
+            { "id": "4-5-8", "title": "5.8 Jurisdictions and policy provisions on government services across levels (सरकारी सेवा सञ्चालन क्षेत्राधिकार र नीति)", "note": "notes/paper-4/5.8-service-jurisdiction-across-levels.md" },
+            { "id": "4-5-9", "title": "5.9 Code of conduct, discipline, integrity and ethics of Parliamentarians (सांसद र निर्वाचित प्रतिनिधिको आचारसंहिता)", "note": "notes/paper-4/5.9-parliamentarian-code-of-conduct.md" }
+          ]
+        }
+      ]
+    },
+    {
+      "paper": "MoFA Extra Paper I: English Language",
+      "sections": [
+        {
+          "title": "Section A: Composition - 20M (800–1000 Words)",
+          "topics": [
+            { "id": "mofa1-a-1", "title": "Q1. Essay Writing (20M × 1)", "note": "notes/mofa-paper-1/a-1-essay-writing.md" }
+          ]
+        },
+        {
+          "title": "Section B: Translation - 30M (200–250 Words Each)",
+          "topics": [
+            { "id": "mofa1-b-2", "title": "Q2. Translate English into Nepali (15M × 1)", "note": "notes/mofa-paper-1/b-2-english-to-nepali-translation.md" },
+            { "id": "mofa1-b-3", "title": "Q3. Translate Nepali into English (15M × 1)", "note": "notes/mofa-paper-1/b-3-nepali-to-english-translation.md" }
+          ]
+        },
+        {
+          "title": "Section C: Comprehension & Précis Writing - 30M",
+          "topics": [
+            { "id": "mofa1-c-4", "title": "Q4. Comprehension (~500 words, 5 × 3M = 15M)", "note": "notes/mofa-paper-1/c-4-comprehension.md" },
+            { "id": "mofa1-c-5", "title": "Q5. Précis Writing (~450–500 words to ~33%, 15M)", "note": "notes/mofa-paper-1/c-5-precis-writing.md" }
+          ]
+        },
+        {
+          "title": "Section D: Diplomatic Correspondence / Writing - 20M (10M × 2)",
+          "topics": [
+            { "id": "mofa1-d-6a", "title": "6.1 First Person Note & Third Person Note", "note": "notes/mofa-paper-1/d-6.1-first-and-third-person-notes.md" },
+            { "id": "mofa1-d-6b", "title": "6.2 Joint Communiqué & Press Statement", "note": "notes/mofa-paper-1/d-6.2-joint-communique-and-press-statement.md" }
+          ]
+        }
+      ]
+    },
+    {
+      "paper": "MoFA Extra Paper II: Foreign Policy & International Relations",
+      "sections": [
+        {
+          "title": "Section A - 20M (2Q × 10M)",
+          "topics": [
+            { "id": "mofa2-a-1", "title": "Ch. 1 Nepal's Foreign Policy (1.1–1.9)", "note": "notes/mofa-paper-2/1-nepals-foreign-policy.md" },
+            { "id": "mofa2-a-2", "title": "Ch. 2 Strategic & Political Relations: SAARC, Major Powers & Partners (2.1–2.3)", "note": "notes/mofa-paper-2/2-strategic-and-political-relations.md" }
+          ]
+        },
+        {
+          "title": "Section B - 30M (3Q × 10M)",
+          "topics": [
+            { "id": "mofa2-b-3", "title": "Ch. 3 Nepal and International Organizations/Institutions (3.1–3.8)", "note": "notes/mofa-paper-2/3-international-organizations.md" },
+            { "id": "mofa2-b-4", "title": "Ch. 4 Nepal, NAM, LDCs, LLDCs & G77+China (4.1–4.5)", "note": "notes/mofa-paper-2/4-nam-ldcs-lldcs-and-g77.md" },
+            { "id": "mofa2-b-5", "title": "Ch. 5 Regional Organizations and Nepal: SAARC, BIMSTEC, EU, ASEAN, SCO (5.1–5.4)", "note": "notes/mofa-paper-2/5-regional-organizations-and-nepal.md" }
+          ]
+        },
+        {
+          "title": "Section C - 20M (2Q × 10M)",
+          "topics": [
+            { "id": "mofa2-c-6", "title": "Ch. 6 Economic Diplomacy: Case of Nepal (6.1–6.7)", "note": "notes/mofa-paper-2/6-economic-diplomacy-nepal.md" },
+            { "id": "mofa2-c-7", "title": "Ch. 7 MoFA, Diplomatic/Consular Missions & Vienna Conventions 1961/1963 (7.1–7.6)", "note": "notes/mofa-paper-2/7-mofa-missions-and-vienna-conventions.md" }
+          ]
+        },
+        {
+          "title": "Section D - 30M (3Q × 10M)",
+          "topics": [
+            { "id": "mofa2-d-8", "title": "Ch. 8 Nepal's Bilateral Treaties: India (1950, 1953, 1960) & China (1960) (8.1–8.4)", "note": "notes/mofa-paper-2/8-nepals-bilateral-treaties.md" },
+            { "id": "mofa2-d-9", "title": "Ch. 9 Diplomacy: Definition, Changing Role, Types, Terminologies & Negotiation (9.1–9.5)", "note": "notes/mofa-paper-2/9-diplomacy-types-terminologies-negotiation.md" },
+            { "id": "mofa2-d-10", "title": "Ch. 10 IR Theories, International Law & Treaty Making (10.1–10.2)", "note": "notes/mofa-paper-2/10-ir-theories-and-international-law.md" }
+          ]
+        }
+      ]
+    }
+  ]
+}
