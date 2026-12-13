@@ -12,7 +12,8 @@
       "topics": [
         {
           "title": "1.1 Fundamentals of governance: concept, context and characteristics — शासनका आधारभूत पक्षहरू: अवधारणा, सन्दर्भ र विशेषताहरू",
-          "note": "notes/second/1.1-fundamentals-of-governance.md"
+          "note": "notes/second/1.1-fundamentals-of-governance.md",
+          "examNote": "notes/second/1.1-fundamentals-of-governance-exam.md"
         },
         {
           "title": "1.2 Political and administrative structures of governance — शासनको राजनीतिक तथा प्रशासनिक संरचना",

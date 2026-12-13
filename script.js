@@ -200,32 +200,80 @@ function renderCards() {
 function openSectionModal(sec) {
   modalTag.textContent = sec.tag;
   modalTitle.textContent = sec.label;
-  modalBody.innerHTML = `<div id="topicList"></div><div id="noteViewer" class="note-box" hidden></div>`;
+  modalBody.innerHTML = `
+    <div id="topicList"></div>
+    <div id="noteModePicker" class="note-mode-picker" hidden></div>
+    <div id="noteViewer" class="note-box" hidden></div>
+  `;
 
   const topicList = document.getElementById("topicList");
+  const modePicker = document.getElementById("noteModePicker");
   const noteViewer = document.getElementById("noteViewer");
 
+  async function loadMarkdownFile(path, emptyMessage) {
+    noteViewer.hidden = false;
+    if (!path) {
+      noteViewer.innerHTML = `<p>${escapeHtml(emptyMessage)}</p>`;
+      return;
+    }
+    noteViewer.innerHTML = `<p>Loading note...</p>`;
+    try {
+      const res = await fetch(path, { cache: "no-store" });
+      if (!res.ok) throw new Error("Not found");
+      const md = await res.text();
+      noteViewer.innerHTML = marked.parse(md);
+    } catch {
+      noteViewer.innerHTML = `<p>Could not load <code>${escapeHtml(path)}</code>. Check that the file exists and is pushed to GitHub Pages.</p>`;
+    }
+  }
+
   sec.topics.forEach((t) => {
+    const hasNormal = Boolean(t.note);
+    const hasExam = Boolean(t.examNote);
+
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "topic-btn";
-    btn.textContent = t.note ? `${t.title}  [Note Ready]` : t.title;
-    btn.onclick = async () => {
-      noteViewer.hidden = false;
-      if (!t.note) {
-        noteViewer.innerHTML = `<p>No Obsidian note linked yet for this topic.</p>`;
+
+    let badge = "";
+    if (hasNormal && hasExam) {
+      badge = "  [Normal + Exam Ready]";
+    } else if (hasNormal) {
+      badge = "  [Note Ready]";
+    } else if (hasExam) {
+      badge = "  [Exam Note Ready]";
+    }
+    btn.textContent = `${t.title}${badge}`;
+
+    btn.onclick = () => {
+      noteViewer.hidden = true;
+      noteViewer.innerHTML = "";
+
+      if (!hasNormal && !hasExam) {
+        modePicker.hidden = true;
+        noteViewer.hidden = false;
+        noteViewer.innerHTML = `<p>No note or exam answer linked yet for this topic.</p>`;
         return;
       }
-      noteViewer.innerHTML = `<p>Loading note...</p>`;
-      try {
-        const res = await fetch(t.note);
-        if (!res.ok) throw new Error("Not found");
-        const md = await res.text();
-        noteViewer.innerHTML = marked.parse(md);
-      } catch {
-        noteViewer.innerHTML = `<p>Could not load <code>${escapeHtml(t.note)}</code>. Check that the file exists and is pushed to GitHub Pages.</p>`;
-      }
+
+      modePicker.hidden = false;
+      modePicker.innerHTML = `
+        <p class="mode-prompt">Choose what to open for <strong>${escapeHtml(t.title)}</strong>:</p>
+        <div class="mode-buttons">
+          <button type="button" id="btnNormalNote" class="mode-btn">Normal Note</button>
+          <button type="button" id="btnExamNote" class="mode-btn">Exam Oriented Answer</button>
+        </div>
+      `;
+
+      document.getElementById("btnNormalNote").onclick = () => {
+        loadMarkdownFile(t.note, "Normal note has not been added for this topic yet.");
+      };
+
+      document.getElementById("btnExamNote").onclick = () => {
+        loadMarkdownFile(t.examNote, "Exam-oriented answer has not been added for this topic yet.");
+      };
     };
+
     topicList.appendChild(btn);
   });
 
